@@ -1,8 +1,7 @@
-# Question 20 – Product Inventory
 
 ## 📖 Overview
 
-This project is a JavaScript solution for **Question 20 – Product Inventory**. It demonstrates how to manage a small shop's inventory using arrays, objects, and common JavaScript array methods.
+This project is a JavaScript solution  It demonstrates how to manage a small shop's inventory using arrays, objects, and common JavaScript array methods.
 
 ## ✨ Features
 
