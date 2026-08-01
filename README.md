@@ -38,12 +38,3 @@ git clone https://github.com/Sumeya472/m1w4.git
 
 3. Open `index.html` in your browser.
 
-## 👩‍💻 Author
-
-**Sumeya Seid**
-
-- GitHub: https://github.com/Sumeya472
-
-## 📄 License
-
-This project was created for educational purposes as part of my web development learning journey.
